@@ -34,7 +34,7 @@ jobs:
         run: mvn -B package
 
       - name: Verify jar
-        uses: pivovarit/verify-jar-action@v1.4.0
+        uses: pivovarit/verify-jar-action@v1.5.0
         with:
           directory: 'target'
           java-version: '8'
